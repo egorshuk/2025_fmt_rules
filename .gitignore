@@ -1,0 +1,13 @@
+asy/
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.pre
+*.toc
+*.xdv
+*.synctex
+*.synctex.gz
+*.nav
+*.snm
